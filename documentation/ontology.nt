@@ -1,9 +1,9 @@
 <https://edint.es/def/fotovoltaica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://edint.es/def/fotovoltaica> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/fotovoltaica/0.2.1> .
+<https://edint.es/def/fotovoltaica> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/fotovoltaica/0.2.2> .
 <https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/abstract> "El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de los conceptos relacionados con las instalaciones fotovoltaicas que se encuentran en los elementos de la infraestructura de un municipio y la medición de la generación, consumo, acumulación y vertido de electricidad en la red realizada por estas instalaciones."@es .
 <https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/abstract> "The purpose of this ontology is to provide a common vocabulary for the representation of concepts related to photovoltaic systems found in the infrastructure elements of a municipality and the measurement of the generation, consumption, storage and export of electricity into the grid by these installations."@en .
-<https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Photovoltaic System Ontology. EDINT. Revision: v0.2.1."@en .
-<https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Instalación Fotovoltaica. EDINT. Revisión: v0.2.1."@es .
+<https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Photovoltaic System Ontology. EDINT. Revision: v0.2.2."@en .
+<https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Instalación Fotovoltaica. EDINT. Revisión: v0.2.2."@es .
 <https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/created> "2026-03-26"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/creator> _:genid1 .
 _:genid1 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
@@ -22,9 +22,9 @@ _:genid5 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 _:genid5 <http://xmlns.com/foaf/0.1/name> "Daniel Doña" .
 <https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/description> "La ontología de instalaciones fotovoltaicas describe todos los conceptos relacionados con las instalaciones de este tipo que se encuentran en los elementos de la infraestructura de un municipio y la medición de la generación, consumo, acumulación y vertido de electricidad en la red."@es .
 <https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/description> "The ontology of photovoltaic systems describes all the concepts related to installations of this type that are found in the elements of the infrastructure of a municipality and the measurement of the generation, consumption, accumulation and exported electricity into the grid."@en .
-<https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/issued> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/issued> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/modified> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/fotovoltaica> <http://purl.org/dc/terms/publisher> _:genid6 .
 _:genid6 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "FEMP" .
@@ -35,8 +35,8 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/fotovoltaica> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://edint.es/def/fotovoltaica#" .
 <https://edint.es/def/fotovoltaica> <http://www.w3.org/2000/01/rdf-schema#label> "Instalaciones Fotovoltaicas"@es .
 <https://edint.es/def/fotovoltaica> <http://www.w3.org/2000/01/rdf-schema#label> "Photovoltaic Systems"@en .
-<https://edint.es/def/fotovoltaica> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-fotovoltaica/releases/tag/v0.2.0> .
-<https://edint.es/def/fotovoltaica> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.1" .
+<https://edint.es/def/fotovoltaica> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-fotovoltaica/releases/tag/v0.2.1> .
+<https://edint.es/def/fotovoltaica> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.2" .
 <https://edint.es/def/fotovoltaica> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-fotovoltaica> .
 <https://edint.es/def/fotovoltaica> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/fotovoltaica> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .

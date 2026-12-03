@@ -14,8 +14,7 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:vocab="https://w3id.org/widoco/vocab#"
-     xmlns:schema="https://schema.org/"
-     xmlns:schema1="http://schema.org/">
+     xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/fotovoltaica">
         <owl:versionIRI rdf:resource="https://edint.es/def/fotovoltaica/0.2.1"/>
         <terms:abstract xml:lang="es">El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de los conceptos relacionados con las instalaciones fotovoltaicas que se encuentran en los elementos de la infraestructura de un municipio y la medición de la generación, consumo, acumulación y vertido de electricidad en la red realizada por estas instalaciones.</terms:abstract>
@@ -271,20 +270,6 @@
 
 
     <owl:AnnotationProperty rdf:about="http://qudt.org/schema/qudt/informativeReference"/>
-    
-
-
-    <!-- http://schema.org/domainIncludes -->
-
-
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
-    
-
-
-    <!-- http://schema.org/rangeIncludes -->
-
-
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
     
 
 
@@ -550,20 +535,6 @@ Systems of units may distinguish between base and derived units.
 
 
     <owl:ObjectProperty rdf:about="http://qudt.org/schema/qudt/unitFor"/>
-    
-
-
-    <!-- http://schema.org/manufacturer -->
-
-
-    <owl:ObjectProperty rdf:about="http://schema.org/manufacturer">
-        <rdfs:range rdf:resource="https://schema.org/Organization"/>
-        <rdfs:comment xml:lang="es">El fabricante del producto.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org/"/>
-        <rdfs:label xml:lang="es">fabricante</rdfs:label>
-        <rdfs:label xml:lang="en">manufacturer</rdfs:label>
-    </owl:ObjectProperty>
     
 
 
@@ -876,6 +847,20 @@ These concepts are defined in a taxonomy (SKOS concept scheme).</rdfs:comment>
         <rdfs:comment xml:lang="en">Organization that installed the system.</rdfs:comment>
         <rdfs:label xml:lang="en">installation organization</rdfs:label>
         <rdfs:label xml:lang="es">organización instaladora</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://schema.org/manufacturer -->
+
+
+    <owl:ObjectProperty rdf:about="https://schema.org/manufacturer">
+        <rdfs:range rdf:resource="https://schema.org/Organization"/>
+        <rdfs:comment xml:lang="es">El fabricante del producto.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
+        <rdfs:label xml:lang="es">fabricante</rdfs:label>
+        <rdfs:label xml:lang="en">manufacturer</rdfs:label>
     </owl:ObjectProperty>
     
 

@@ -149,12 +149,6 @@ _:genid18 <http://www.w3.org/2000/01/rdf-schema#label> "GeoSPARQL"@en .
 # http://qudt.org/schema/qudt/informativeReference
 <http://qudt.org/schema/qudt/informativeReference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
-# http://schema.org/domainIncludes
-<http://schema.org/domainIncludes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-# 
-# http://schema.org/rangeIncludes
-<http://schema.org/rangeIncludes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-# 
 # http://www.w3.org/2002/07/owl#versionIRI
 <http://www.w3.org/2002/07/owl#versionIRI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
@@ -276,15 +270,6 @@ _:genid18 <http://www.w3.org/2000/01/rdf-schema#label> "GeoSPARQL"@en .
 # 
 # http://qudt.org/schema/qudt/unitFor
 <http://qudt.org/schema/qudt/unitFor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-# 
-# http://schema.org/manufacturer
-<http://schema.org/manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<http://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <https://schema.org/Organization> .
-<http://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "El fabricante del producto."@es .
-<http://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "The manufacturer of the product."@en .
-<http://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
-<http://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "fabricante"@es .
-<http://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "manufacturer"@en .
 # 
 # http://www.opengis.net/ont/geosparql#hasGeometry
 <http://www.opengis.net/ont/geosparql#hasGeometry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -483,6 +468,15 @@ _:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://edint.es/def/fotovoltaica#installationOrganization> <http://www.w3.org/2000/01/rdf-schema#comment> "Organization that installed the system."@en .
 <https://edint.es/def/fotovoltaica#installationOrganization> <http://www.w3.org/2000/01/rdf-schema#label> "installation organization"@en .
 <https://edint.es/def/fotovoltaica#installationOrganization> <http://www.w3.org/2000/01/rdf-schema#label> "organización instaladora"@es .
+# 
+# https://schema.org/manufacturer
+<https://schema.org/manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <https://schema.org/Organization> .
+<https://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "El fabricante del producto."@es .
+<https://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "The manufacturer of the product."@en .
+<https://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://schema.org/> .
+<https://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "fabricante"@es .
+<https://schema.org/manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "manufacturer"@en .
 # 
 # 
 # 
